@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Law Office of Gilbert Martinez | Criminal Defense in Austin</title>
+<meta name="description" content="Gilbert Martinez helps people in Austin with criminal defense matters, with straight answers and personal attention from the first call.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#2f1216; --accent:#9a6f3c; --paper:#f7f1ea; --gold:#d1a774; --muted:#6b6f76; --line:rgba(0,0,0,.09);
+          --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif; --sans:Inter, -apple-system, "Segoe UI", sans-serif; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; font:16px/1.7 var(--sans); color:#24272c; background:var(--paper); -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  img { max-width:100%; display:block; }
+  .container { width:min(1160px, 90vw); margin:0 auto; }
+  h1, h2, h3 { font-family:var(--serif); font-weight:600; letter-spacing:-.005em; line-height:1.1; margin:0; }
+  .eyebrow { font-size:12.5px; letter-spacing:.22em; text-transform:uppercase; font-weight:500; }
+
+  /* nav */
+  nav { position:fixed; inset:0 0 auto; z-index:20; transition:background .35s, padding .35s, box-shadow .35s; padding:22px 0; color:#fff; }
+  nav.solid { background:var(--ink); padding:12px 0; box-shadow:0 8px 30px rgba(0,0,0,.18); }
+  nav .container { display:flex; align-items:center; gap:28px; }
+  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
+  .mono { width:42px; height:42px; display:grid; place-items:center; border:1px solid var(--gold); color:var(--gold); font:600 18px var(--serif); letter-spacing:.04em; }
+  .brand b { font:600 21px var(--serif); letter-spacing:.01em; }
+  nav .links { margin-left:auto; display:flex; gap:28px; font-size:14px; }
+  nav .links a { text-decoration:none; opacity:.85; }
+  nav .links a:hover { opacity:1; color:var(--gold); }
+  nav .cta { border:1px solid var(--gold); padding:9px 18px; font-size:13.5px; text-decoration:none; color:var(--gold); white-space:nowrap; }
+  nav .cta:hover { background:var(--gold); color:var(--ink); }
+
+  /* hero */
+  .hero { position:relative; min-height:100vh; display:flex; align-items:center; color:#fff; overflow:hidden; background:var(--ink); }
+  .hero .bg { position:absolute; inset:-6% 0; background:url(img/columns.jpg) center/cover no-repeat; transform:scale(1.08); animation:zoom 14s ease-out forwards; will-change:transform; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.5), transparent 22%), linear-gradient(100deg, color-mix(in srgb, var(--ink) 94%, transparent) 0%, color-mix(in srgb, var(--ink) 78%, transparent) 45%, color-mix(in srgb, var(--ink) 35%, transparent) 100%); }
+  @keyframes zoom { to { transform:scale(1); } }
+  .hero .container { position:relative; z-index:2; padding:140px 0 110px; }
+  .hero .eyebrow { color:var(--gold); display:flex; align-items:center; gap:14px; }
+  .hero .eyebrow::before { content:""; width:44px; height:1px; background:var(--gold); }
+  .hero h1 { font-size:clamp(46px, 7vw, 92px); margin:22px 0 22px; max-width:14ch; }
+  .hero p { font-size:clamp(17px, 1.6vw, 20px); max-width:46ch; color:rgba(255,255,255,.82); margin:0 0 38px; }
+  .btns { display:flex; gap:14px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; gap:10px; padding:16px 30px; font-size:15px; font-weight:500; text-decoration:none; transition:transform .2s, background .2s, color .2s; }
+  .btn:hover { transform:translateY(-2px); }
+  .btn.gold { background:var(--gold); color:var(--ink); }
+  .btn.gold:hover { background:#fff; }
+  .btn.ghost { border:1px solid rgba(255,255,255,.45); color:#fff; }
+  .btn.ghost:hover { border-color:#fff; background:rgba(255,255,255,.08); }
+  .hero .since { margin-top:56px; display:flex; gap:12px; align-items:center; font-size:13.5px; color:rgba(255,255,255,.7); letter-spacing:.04em; }
+  .scroll { position:absolute; z-index:2; left:50%; bottom:28px; width:1px; height:56px; background:linear-gradient(var(--gold), transparent); animation:drip 2.2s infinite; }
+  @keyframes drip { 0% { transform:scaleY(0); transform-origin:top; } 50% { transform:scaleY(1); transform-origin:top; } 51% { transform-origin:bottom; } 100% { transform:scaleY(0); transform-origin:bottom; } }
+
+  /* stats */
+  .stats { background:var(--ink); color:#fff; border-top:1px solid rgba(255,255,255,.08); }
+  .stats .container { display:grid; grid-template-columns:repeat(3, 1fr); }
+  .stat { padding:38px 24px; text-align:center; border-left:1px solid rgba(255,255,255,.08); }
+  .stat:first-child { border-left:0; }
+  .stat b { display:block; font:600 40px var(--serif); color:var(--gold); line-height:1.1; }
+  .stat span { font-size:12.5px; letter-spacing:.18em; text-transform:uppercase; color:rgba(255,255,255,.6); }
+
+  section { padding:120px 0; }
+  .head { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:end; margin-bottom:60px; }
+  .head .eyebrow { color:var(--accent); }
+  .head h2 { font-size:clamp(36px, 4.4vw, 58px); margin-top:14px; color:var(--ink); }
+  .head p { color:var(--muted); margin:0; max-width:48ch; }
+
+  /* practice areas */
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:1px; background:var(--line); border:1px solid var(--line); }
+  .card { background:var(--paper); padding:42px 36px 46px; position:relative; transition:background .35s, color .35s; }
+  .card::after { content:""; position:absolute; left:36px; bottom:0; height:2px; width:0; background:var(--accent); transition:width .45s; }
+  .card:hover { background:#fff; }
+  .card:hover::after { width:60px; }
+  .card .num { font:600 15px var(--serif); color:var(--accent); letter-spacing:.1em; }
+  .card h3 { font-size:28px; margin:16px 0 12px; color:var(--ink); }
+  .card p { margin:0; color:var(--muted); font-size:15.5px; }
+
+  /* image band */
+  .band { position:relative; color:#fff; padding:150px 0; background:var(--ink) url(img/bookshelf.jpg) center/cover fixed; }
+  .band::before { content:""; position:absolute; inset:0; background:color-mix(in srgb, var(--ink) 80%, transparent); }
+  .band .container { position:relative; text-align:center; }
+  .band blockquote { margin:0 auto; font:500 clamp(30px, 4vw, 52px)/1.25 var(--serif); max-width:22ch; }
+  .band blockquote::before { content:"\201C"; display:block; font-size:90px; line-height:.6; color:var(--gold); margin-bottom:14px; }
+  .band cite { display:block; margin-top:26px; font-style:normal; font-size:13px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold); }
+
+  /* about */
+  .about .container { display:grid; grid-template-columns:1fr 1.05fr; gap:80px; align-items:center; }
+  .frame { position:relative; }
+  .frame img { width:100%; aspect-ratio:4/5; object-fit:cover; }
+  .frame::before { content:""; position:absolute; inset:-18px 18px 18px -18px; border:1px solid var(--accent); z-index:-1; }
+  .frame .tag { position:absolute; right:-24px; bottom:36px; background:var(--ink); color:#fff; padding:22px 26px; max-width:230px; }
+  .frame .tag b { display:block; font:600 34px var(--serif); color:var(--gold); line-height:1; }
+  .frame .tag span { font-size:13px; color:rgba(255,255,255,.7); }
+  .about .eyebrow { color:var(--accent); }
+  .about h2 { font-size:clamp(36px, 4.2vw, 54px); margin:14px 0 26px; color:var(--ink); }
+  .about p { color:#4a4e55; margin:0 0 18px; }
+  .values { display:grid; grid-template-columns:repeat(3, 1fr); gap:22px; margin-top:34px; padding-top:30px; border-top:1px solid var(--line); }
+  .values b { display:block; font:600 20px var(--serif); color:var(--ink); margin-bottom:4px; }
+  .values span { font-size:14px; color:var(--muted); line-height:1.55; display:block; }
+
+  /* process */
+  .process { background:#fff; }
+  .steps { display:grid; grid-template-columns:repeat(3, 1fr); gap:50px; counter-reset:s; }
+  .step { border-top:1px solid var(--ink); padding-top:28px; }
+  .step::before { counter-increment:s; content:"Step " counter(s); font-size:12.5px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent); }
+  .step h3 { font-size:28px; margin:14px 0 10px; color:var(--ink); }
+  .step p { margin:0; color:var(--muted); }
+
+  /* contact */
+  .contact { position:relative; color:#fff; background:var(--ink) url(img/gavel-dark.jpg) center/cover fixed; }
+  .contact::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, color-mix(in srgb, var(--ink) 96%, transparent), color-mix(in srgb, var(--ink) 82%, transparent)); }
+  .contact .container { position:relative; display:grid; grid-template-columns:1fr 1fr; gap:70px; }
+  .contact .eyebrow { color:var(--gold); }
+  .contact h2 { font-size:clamp(38px, 4.6vw, 60px); margin:14px 0 22px; }
+  .contact .intro { color:rgba(255,255,255,.75); max-width:42ch; }
+  .details { list-style:none; padding:0; margin:36px 0 0; }
+  .details li { padding:16px 0; border-top:1px solid rgba(255,255,255,.14); display:grid; grid-template-columns:110px 1fr; }
+  .details span { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); padding-top:4px; }
+  .details a { text-decoration:none; }
+  .details a:hover { color:var(--gold); }
+  form { background:var(--paper); color:#24272c; padding:44px 40px; }
+  form h3 { font-size:30px; color:var(--ink); margin-bottom:6px; }
+  form .small { font-size:14px; color:var(--muted); margin:0 0 24px; }
+  form label { display:block; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin:16px 0 6px; }
+  form input, form textarea, form select { width:100%; padding:13px 14px; border:1px solid var(--line); background:#fff; font:inherit; font-size:15px; outline:none; }
+  form input:focus, form textarea:focus, form select:focus { border-color:var(--accent); }
+  form textarea { min-height:110px; resize:vertical; }
+  form button { margin-top:24px; width:100%; padding:16px; border:0; background:var(--ink); color:#fff; font:500 15px var(--sans); cursor:pointer; transition:background .2s; }
+  form button:hover { background:var(--accent); }
+  form .ok { display:none; margin-top:14px; font-size:14px; color:var(--accent); }
+
+  .map { height:380px; filter:grayscale(.85) contrast(1.05); border:0; width:100%; display:block; }
+  footer { background:var(--ink); color:rgba(255,255,255,.6); font-size:13.5px; padding:56px 0 40px; }
+  footer .top { display:flex; justify-content:space-between; align-items:center; gap:30px; flex-wrap:wrap; padding-bottom:30px; border-bottom:1px solid rgba(255,255,255,.1); color:#fff; }
+  footer .soc { display:flex; gap:12px; }
+  footer .soc a { width:38px; height:38px; border:1px solid rgba(255,255,255,.25); display:grid; place-items:center; color:#fff; }
+  footer .soc a:hover { border-color:var(--gold); color:var(--gold); }
+  footer .legal { padding-top:26px; display:grid; gap:10px; }
+  .demo { position:fixed; left:18px; bottom:18px; z-index:30; background:#fff; color:#333; font-size:12.5px; padding:9px 14px; box-shadow:0 8px 28px rgba(0,0,0,.18); display:flex; gap:10px; align-items:center; }
+  .demo button { border:0; background:none; cursor:pointer; color:#999; font-size:16px; line-height:1; padding:0; }
+
+  .reveal { opacity:0; transform:translateY(28px); transition:opacity .9s cubic-bezier(.2,.7,.2,1) var(--d, 0ms), transform .9s cubic-bezier(.2,.7,.2,1) var(--d, 0ms); }
+  .reveal.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity:1; transform:none; transition:none; } .hero .bg, .scroll { animation:none; } }
+  @media (max-width: 900px) {
+    nav .links { display:none; } nav .cta { margin-left:auto; }
+    .head, .about .container, .contact .container { grid-template-columns:1fr; gap:40px; }
+    .steps, .values { grid-template-columns:1fr; gap:28px; }
+    .stats .container { grid-template-columns:1fr; } .stat { border-left:0; border-top:1px solid rgba(255,255,255,.08); }
+    .frame .tag { right:12px; } section { padding:84px 0; }
+    .band, .contact { background-attachment:scroll; }
+  }
+  @media (max-width: 600px) { nav .brand b { display:none; } }
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="container">
+  <a class="brand" href="#top"><span class="mono">GM</span><b>Law Office of Gilbert Martinez</b></a>
+  <div class="links"><a href="#practice">Practice areas</a><a href="#about">About</a><a href="#process">How it works</a><a href="#contact">Contact</a></div>
+  <a class="cta" href="tel:5124774040">512-477-4040</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="bg" id="herobg"></div>
+  <div class="container">
+    <div class="eyebrow reveal">Criminal Defense · Austin, TX</div>
+    <h1 class="reveal" style="--d:120ms">Law Office of Gilbert Martinez</h1>
+    <p class="reveal" style="--d:240ms">Gilbert Martinez helps people in Austin with criminal defense matters, with straight answers and personal attention from the first call.</p>
+    <div class="btns reveal" style="--d:360ms"><a class="btn gold" href="tel:5124774040">Call 512-477-4040</a><a class="btn ghost" href="#contact">Request a consultation</a></div>
+    <div class="since reveal" style="--d:480ms"><span class="mono" style="width:34px;height:34px;font-size:14px">GM</span>Gilbert Martinez · Licensed since 1991</div>
+  </div>
+  <div class="scroll"></div>
+</header>
+
+<div class="stats"><div class="container"><div class="stat reveal" style="--d:0ms"><b>1991</b><span>Year licensed</span></div><div class="stat reveal" style="--d:90ms"><b>Criminal Defense</b><span>Focus</span></div><div class="stat reveal" style="--d:180ms"><b>Austin</b><span>Local office</span></div></div></div>
+
+<section id="practice"><div class="container">
+  <div class="head">
+    <div><div class="eyebrow reveal">Practice areas</div><h2 class="reveal" style="--d:100ms">How we can help</h2></div>
+    <p class="reveal" style="--d:200ms">Focused legal help for individuals, families and businesses in Austin, TX. If you are not sure whether your situation fits, call and ask. A short conversation is often enough to point you in the right direction.</p>
+  </div>
+  <div class="cards">
+        <article class="card reveal" style="--d:0ms">
+          <div class="num">01</div>
+          <h3>Criminal Defense</h3>
+          <p>Charged with an offence? We explain the process, protect your rights at every step and prepare a defence built on the facts of your case.</p>
+        </article>
+        <article class="card reveal" style="--d:70ms">
+          <div class="num">02</div>
+          <h3>Legal Consultations</h3>
+          <p>Sit down with a lawyer to understand where you stand and what your options are before you decide anything.</p>
+        </article>
+        <article class="card reveal" style="--d:140ms">
+          <div class="num">03</div>
+          <h3>Court &amp; Hearing Representation</h3>
+          <p>From the first appearance to the final hearing, you have someone prepared and in your corner.</p>
+        </article>
+  </div>
+</div></section>
+
+<div class="band"><div class="container">
+  <blockquote class="reveal">Good counsel begins with listening.</blockquote>
+  <cite class="reveal" style="--d:150ms">Law Office of Gilbert Martinez</cite>
+</div></div>
+
+<section class="about" id="about"><div class="container">
+  <div class="frame reveal">
+    <img src="img/gavel-marble.jpg" alt="" loading="lazy">
+    <div class="tag"><b>35+</b><span>years licensed in TX</span></div>
+  </div>
+  <div>
+    <div class="eyebrow reveal">About the attorney</div>
+    <h2 class="reveal" style="--d:100ms">Gilbert Martinez</h2>
+    <p class="reveal" style="--d:180ms">Law Office of Gilbert Martinez is the Austin practice of Gilbert Martinez. Gilbert has been licensed since 1991, more than 35 years of helping clients through difficult moments.</p>
+    <p class="reveal" style="--d:240ms">When you contact the office, you deal directly with the attorney handling your matter. Every case starts with a conversation about what happened, what you need, and what your options are, so you can make decisions with a clear picture of the road ahead.</p>
+    <div class="values reveal" style="--d:320ms">
+      <div><b>Straight answers</b><span>Clear advice in plain language, without the jargon.</span></div>
+      <div><b>Personal attention</b><span>You work with your attorney, not a call centre.</span></div>
+      <div><b>Local knowledge</b><span>Rooted in Austin and the courts and offices that serve it.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="process" id="process"><div class="container">
+  <div class="head">
+    <div><div class="eyebrow reveal">How it works</div><h2 class="reveal" style="--d:100ms">Three simple steps</h2></div>
+    <p class="reveal" style="--d:200ms">Getting legal help shouldn't be confusing. Here is what to expect when you reach out.</p>
+  </div>
+  <div class="steps">
+    <div class="step reveal"><h3>Reach out</h3><p>Call 512-477-4040 or send a message through the form. Tell us briefly what is going on.</p></div>
+    <div class="step reveal" style="--d:120ms"><h3>Talk it through</h3><p>Meet with Gilbert to review your situation, your documents and your options.</p></div>
+    <div class="step reveal" style="--d:240ms"><h3>Move forward</h3><p>Leave with a clear plan for next steps, so you know exactly what happens and when.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="container">
+  <div>
+    <div class="eyebrow reveal">Contact</div>
+    <h2 class="reveal" style="--d:100ms">Let's talk about your situation</h2>
+    <p class="intro reveal" style="--d:180ms">Reach out to schedule a consultation with Gilbert Martinez. Calls are the fastest way to reach the office.</p>
+    <ul class="details reveal" style="--d:260ms"><li><span>Phone</span><a href="tel:5124774040">512-477-4040</a></li><li><span>Office</span>2101 S. IH 35, Suite 100<br>Austin, TX</li><li><span>Hours</span>By appointment</li></ul>
+  </div>
+  <form class="reveal" style="--d:200ms" onsubmit="event.preventDefault(); this.querySelector('.ok').style.display='block'; this.reset();">
+    <h3>Request a consultation</h3>
+    <p class="small">Tell us a little about your matter and we'll be in touch.</p>
+    <label for="n">Name</label><input id="n" autocomplete="off">
+    <label for="p">Phone or email</label><input id="p" autocomplete="off">
+    <label for="a">Matter</label><select id="a"><option>Criminal Defense</option><option>Legal Consultations</option><option>Court &amp; Hearing Representation</option><option>Something else</option></select>
+    <label for="m">How can we help?</label><textarea id="m"></textarea>
+    <button type="submit">Send request</button>
+    <div class="ok">Preview only: this demo form doesn't send anything yet.</div>
+  </form>
+</div></section>
+
+<iframe class="map" title="Office location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=2101+S.+IH+35%2C+Suite+100%2C+Austin%2C+TX&z=15&output=embed"></iframe>
+
+<footer><div class="container">
+  <div class="top"><a class="brand" href="#top"><span class="mono">GM</span><b>Law Office of Gilbert Martinez</b></a><div class="soc"><a href="https://www.facebook.com/martinezdefense/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.7-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a></div></div>
+  <div class="legal">
+    <div>Attorney Advertising. The information on this website is general information only and is not legal advice. Contacting us does not create an attorney-client relationship.</div>
+    <div>© 2026 Law Office of Gilbert Martinez · Austin, TX</div>
+  </div>
+</div></footer>
+
+<div class="demo" id="demo">Website concept by Sulo Systems for Law Office of Gilbert Martinez<button aria-label="Hide" onclick="this.parentNode.remove()">×</button></div>
+
+<script>
+  const nav = document.getElementById("nav"), bg = document.getElementById("herobg");
+  const onScroll = () => {
+    nav.classList.toggle("solid", scrollY > 60);
+    if (scrollY < innerHeight) bg.style.translate = `0 ${scrollY * 0.3}px`;
+  };
+  addEventListener("scroll", onScroll, { passive: true }); onScroll();
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); } }), { threshold: .15, rootMargin: "0px 0px -40px 0px" });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
